@@ -1,12 +1,12 @@
 {
-    "version": "0.2.0",
+    "version": "0.3.0",
     "description": "Voice chat and low-latency screen sharing for small groups",
     "homepage": "https://github.com/Locietta/loopcast",
     "license": "MIT OR Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Locietta/loopcast/releases/download/v0.2.0/loopcast-v0.2.0-windows-x64.zip",
-            "hash": "a72d320be6c1facfc5f189ee222d902d58b5e7513de5ae2f4e48b784f1581db1"
+            "url": "https://github.com/Locietta/loopcast/releases/download/v0.3.0/loopcast-v0.3.0-windows-x64.zip",
+            "hash": "3bba497a70c3fdd6a61bcbb5a3ab86b5810ed97de5fe7907237b95bbbc1e1ba5"
         }
     },
     "bin": [
