@@ -1,12 +1,12 @@
 {
-    "version": "0.7.1",
+    "version": "0.8.0",
     "description": "Agent-first native Windows Bash with enhanced MCP server (auto-background wait_ms, bash_wait, parallel read-only calls, cwd override, shill --doctor, Antigravity hooks); fork of sill",
     "homepage": "https://github.com/Locietta/shill",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Locietta/shill/releases/download/v0.7.1/shill-windows-x64.zip",
-            "hash": "b2c5a98d342726d7d1e6000072729f7b99b988497ac1ab522277fcc3f5ce2ada",
+            "url": "https://github.com/Locietta/shill/releases/download/v0.8.0/shill-windows-x64.zip",
+            "hash": "76bb7e7034cbb45465b577a236834a219b41712856ea819f997c2e0f7d39cc02",
             "extract_dir": "shill"
         }
     },
